@@ -1,6 +1,6 @@
 package com.oops.Abstraction;
 
-public abstract interface Animal {
+public interface Animal {
 
 	public abstract void eat();
 
@@ -12,4 +12,4 @@ public abstract interface Animal {
 		System.out.println("Animal can Sleep");
 	}
 
-}
+} 
